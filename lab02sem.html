@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+
+  <!-- ❌ Title genérico, sem palavra-chave, sem marca -->
+  <title>Home</title>
+
+  <!-- ❌ Meta description AUSENTE -->
+  <!-- ❌ Canonical AUSENTE -->
+  <!-- ❌ Robots meta AUSENTE -->
+  <!-- ❌ Open Graph AUSENTE -->
+  <!-- ❌ Schema.org AUSENTE -->
+  <!-- ❌ Sem `lang` no html (acessibilidade + SEO) -->
+
+  <!-- ❌ CSS externo "pesado" que bloqueia renderização.
+       Simulamos com um link para uma folha fictícia de 300KB. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900|Open+Sans:300,400,600,700|Lato:300,400,700|Montserrat:300,400,500,700,900|Poppins:300,400,500,700,900">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- ❌ JS externo bloqueante no head -->
+  <script src="https://cdn.example.com/analytics.js"></script>
+  <script src="https://cdn.example.com/vendor.js"></script>
+
+  <style>
+    body{font-family:Arial,sans-serif;color:#333;background:#fff;margin:0;}
+    .header{padding:16px;background:#f4f4f4;text-align:center;}
+    .header b{font-size:20px;}
+    .hero{padding:20px;}
+    .hero-img{width:1600px;height:1200px;}
+    .cta{background:blue;color:white;padding:12px 24px;text-decoration:none;display:inline-block;}
+    .feature{padding:16px;border:1px solid #ccc;margin:8px;}
+    .footer{padding:16px;text-align:center;background:#eee;font-size:12px;}
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <b>ByteHub Cursos</b>
+    <a href="/cursos">clique aqui</a>
+    <a href="/sobre">clique aqui</a>
+    <a href="/contato">saiba mais</a>
+  </div>
+
+  <div class="hero">
+    <!-- ❌ h1 repetido 3 vezes, todos iguais -->
+    <h1>Aprenda programação com projetos práticos</h1>
+    <h1>Bem-vindo ao ByteHub</h1>
+    <h1>Increva-se</h1>
+
+    <p>Curso do zero ao avançado. Turmas pequenas, mentoria individual e certificado reconhecido pelo mercado.</p>
+    <a href="/inscricao" class="cta">clique aqui</a>
+
+    <!-- ❌ Imagem 1600x1200 SEM width/height no HTML (CSS sobrescreve, causando CLS)
+         ❌ alt vazio
+         ❌ SEM loading=lazy
+         ❌ arquivo enorme (não otimizado)
+         ❌ texto crítico dentro da imagem (Google não lê bem) -->
+    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1200'><rect width='1600' height='1200' fill='%23ddd'/><text x='800' y='500' fill='%23000' font-size='80' text-anchor='middle' font-family='sans-serif'>BEM-VINDO AO BYTEHUB</text><text x='800' y='650' fill='%23000' font-size='48' text-anchor='middle' font-family='sans-serif'>CLIQUE AQUI PARA SABER MAIS</text></svg>"
+         alt=""
+         class="hero-img">
+  </div>
+
+  <!-- ❌ Hierarquia pula: usa h4 direto abaixo de h1 -->
+  <h4>Projetos reais</h4>
+  <div class="feature">Você constrói 5 projetos do portfólio durante o curso.</div>
+
+  <h4>Mentoria individual</h4>
+  <div class="feature">Uma sessão 1 a 1 a cada quinze dias com um mentor.</div>
+
+  <h4>Certificado reconhecido</h4>
+  <div class="feature">Ao final, você recebe certificado válido em todo o país.</div>
+
+  <div class="footer">
+    <!-- ❌ Links internos sem texto semântico -->
+    <a href="/termos">clique aqui</a> • <a href="/privacidade">clique aqui</a>
+  </div>
+
+</body>
+</html>
